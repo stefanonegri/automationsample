@@ -1,0 +1,8 @@
+[package]
+org = "stefanonegri"
+name = "automationsample"
+version = "0.1.0"
+title = "AutomationSample"
+
+[build-options]
+sticky = true
